@@ -33,6 +33,8 @@ public class EmitLogTopic {
             channel.basicPublish(EXCHANGE_NAME, routingKey, null, mensaje.getBytes("UTF-8"));
             
             System.out.println(" [PRODUCTOR] Enviado: '" + routingKey + "':'" + mensaje + "'");
+
+            System.out.println("Hello World")
         }
     }
 }
